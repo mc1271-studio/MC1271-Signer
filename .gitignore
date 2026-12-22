@@ -1,0 +1,13 @@
+bin/
+obj/
+dist/
+*.pfx
+*.p12
+*.pem
+*.key
+*.jks
+*.keystore
+*.cer
+*.crt
+*.pdb
+*.user
